@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perfil - Dino da Silva Sauro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Cabeçalho-->
+    <header>
+        <h1>Meu Perfil Acadêmico</h1>
+        <h2>Estudante do Técnico em Desenvolvimento de Sistemas</h2>
+        <a href="#sobre-mim">Sobre mim</a>
+        <a href="#objetivos">Meus objetivos</a>
+        <a href="#competências">Competências</a>
+        <a href="#cursos">Meus cursos</a>
+        <a href="#contato">Contato</a>
+    </header>
+
+    <!-- Informações Pessoais-->
+    <section id="sobre-mim">
+        <h3>Sobre Mim</h3>
+        <p>Nome: Dino da Silva Sauro</p>
+        <p>Idade: 12.000.000</p>
+        <p>Período: 3º ano</p>
+        <p>Instituição: Colégio Estadual Profa. Dirce Celestino do Amaral</p>
+        <video width="500" height="400" controls>
+            <source src="./videos/video.mp4" type="video/mp4">
+        </video>
+    </section>
+
+    <!-- Objetivos -->
+    <section id="objetivos">
+        <h3>Meus Objetivos</h3>
+        <ul>
+            <li>Aprender desenvolvimento WEB</li>
+            <li>Dominar JavaScript</li>
+            <li>Criar projetos reais</li>
+        </ul>
+    </section>
+
+    <section id="competências">
+        <h3>Competências</h3>
+        <table border="1"> <!-- Cria a tabela e adiciona borda -->
+            <thead> <!-- Cabeçalho da tabela -->
+                <tr> <!-- Linha da tabela -->
+                    <th>Competências</th> 
+                </tr>
+            </thead>
+            <tbody> <!-- Corpo da tabela -->
+                <tr> <!-- Primeira linha -->
+                    <td>Liderança</td> <!-- Primeira célula -->
+
+                </tr>
+                <tr>
+                    <td>Proatividade </td> <!-- Primeira célula -->
+                </tr>
+                <tr>
+                    <td>Trabalho em equipe</td> <!-- Primeira célula -->
+                </tr>
+            </tbody>
+           </table>
+        <ol>
+            <li>Liderança</li>
+            <li>Proatividade</li>
+            <li>Trabalho em equipe</li>
+        </ol>
+        <img src="./imagens/845-e1495711576664.jpg" alt="imagem/png">
+    </section>
+
+    <!-- Cursos -->
+    <section id="cursos">
+        <h3>Cursos</h3>
+       <table border="1"> <!-- Cria a tabela e adiciona borda -->
+        <thead> <!-- Cabeçalho da tabela -->
+            <tr> <!-- Linha da tabela -->
+                <th>Curso</th> <!-- Cabeçalho da col1 -->
+                <th>Carga horária</th> <!-- Cabeçalho da col2 -->
+                <th>Status</th> <!-- Cabeçalho da col3 -->
+            </tr>
+        </thead>
+        <tbody> <!-- Corpo da tabela -->
+            <tr> <!-- Primeira linha -->
+                <td>HTML e CSS</td> <!-- Primeira célula -->
+                <td>40h</td> <!-- Segunda célula -->
+                <td>Concluído</td> <!-- Terceira célula -->
+            </tr>
+            <tr>
+                <td>JavaScript básico</td> <!-- Primeira célula -->
+                <td>60h</td> <!-- Segunda célula -->
+                <td>Em Andamento</td> <!-- Terceira célula -->
+            </tr>
+            <tr>
+                <td>Python</td> <!-- Primeira célula -->
+                <td>30h</td> <!-- Segunda célula -->
+                <td>Pendente</td> <!-- Terceira célula -->
+            </tr>
+        </tbody>
+       </table>
+    </section>
+
+    <section id="formulario-contato">
+        <h3>Entre em contato</h3>
+        <form action="#" method="post"></form>
+        <label for="Nome">Nome:</label><br>
+        <input type="text" id="nome" name="nome" required> <br><br>
+        <label for="email">E-mail</label><br>
+        <input type="email" id="email" name="email" placeholder="exemplo@site.com" required><br><br>
+        <label for="assunto">Assunto:</label><br>
+        <input type="text" id="assunto" name="assunto" required><br><br>
+        <label for="mensagem">Mensagem:</label><br>
+        <textarea name="mensagem" id="mensagem" rows="5"></textarea><br><br>
+        <button type="submit">Enviar</button>
+        <button type="reset">Resetar</button>
+
+    </section>
+
+    <!-- Contato -->
+    <footer id="contato">
+        <h3>Contato</h3>
+        <p>E-mail: <a href="mailto:dino.sauro@escola.pr.gov.br">dino.sauro@escola.pr.gov.br</a></p>
+        <p>LinkedIn: <a href="https://www.linkedin.com/in/helcio-padilha/" target="_blank">Dino da Silva Sauro</a></p>
+    </footer>
+
+    <script>
+        if ("serviceWorker" in navigator) {
+            navigator.serviceWorker("service-worker.js")
+            .then(() => console.log("SW registrado com sucesso"))
+            .catch(err => console.error("Erro ao registrar SW", err))
+        }
+    </script>
+</body>
+
+</html>
